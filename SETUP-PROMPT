@@ -3,8 +3,8 @@ copied here. Your job:
   - learn the project from the documents in docs/source/ first, and only then from
     me, asking only about what the documents don't answer
   - fill in the files, build what's missing, and remove what doesn't apply
-  - delete the setup files (SETUP-PROMPT, README.md, and each SETUP-CODEBASE.md)
-    once the workspace is ready
+  - delete the setup files (SETUP-PROMPT, README.md, the starter's LICENSE, and
+    each SETUP-CODEBASE.md) once the workspace is ready
 
 Work through the steps in order. Do not write application code, scaffold a
 framework, or install dependencies. This task ends when the workspace is ready.
@@ -372,8 +372,11 @@ STEP 5: BUILD
 STEP 6: VERIFY, CLEAN UP, REPORT
 ================================================================================
 
-1. Run `sh scripts/check-workspace.sh`. It should end at "ok". A TODO that names
-   its open item doesn't warn; fix anything that does, and run it again.
+1. Delete LICENSE from this folder. It is the starter's own MIT licence, not this
+   project's: the project picks its own licence, or none, and on client work the
+   contract decides, so don't add one unless I ask. Then run
+   `sh scripts/check-workspace.sh`. It should end at "ok". A TODO that names its
+   open item doesn't warn; fix anything that does, and run it again.
 2. Confirm every CLAUDE.md is exactly one line, `@AGENTS.md`. This is the most
    important structural rule here: an expanded CLAUDE.md brings back the drift
    this design prevents.

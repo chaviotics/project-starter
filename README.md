@@ -1,7 +1,11 @@
 # Project Starter
 
-**Read this file first.** `SETUP-PROMPT` is the second step: the text you paste
-into Claude Code or Codex.
+**Start here.** Visual guide: the
+[Project Starter page](https://claude.ai/artifact/F78VAd1ghZF11MdPDy6FtH) shows every
+step with diagrams. To get started, open its
+[Start tab](https://claude.ai/artifact/F78VAd1ghZF11MdPDy6FtH#start), which fills every
+command with your project's name. This README is the full reference: read it before
+`SETUP-PROMPT`, the text you paste into Claude Code or Codex.
 
 Copy this folder to start any new project: client or personal, a signed contract
 or none, a two-week site or a multi-month build. You drop the project's documents
@@ -39,8 +43,9 @@ can read and correct.
    table, citing where each came from, and asks only about the gaps. Signed
    status, money, and AI-vendor clearance always need your own confirmation.
 
-When it finishes, the agent deletes `SETUP-PROMPT` and this README and reports what
-it removed and why.
+When it finishes, the agent deletes `SETUP-PROMPT`, this README and `LICENSE`, and
+reports what it removed and why. The starter itself is MIT-licensed (`LICENSE`); your
+copy's licence is yours to choose, or none, and client work follows the contract.
 
 ## What you end up with
 
@@ -247,7 +252,8 @@ away, should read the codebase's Shipping section rather than bring its own rule
 An idea-scouting skill, one that researches other products and returns a verdict
 before anything is built, should keep its findings in `docs/research/` (a landscape
 of products, a list of ideas with the owner's call, one brief per idea) so research
-builds up instead of starting over.
+builds up instead of starting over. The visual guide's Skills tab shows how one
+such set fits a project's life; the starter itself needs none of them.
 
 ### Design workflow for a site
 

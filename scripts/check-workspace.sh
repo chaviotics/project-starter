@@ -34,6 +34,14 @@ for f in *.md docs/*.md .gitignore .ignore memory/MEMORY.md */AGENTS.md */*/AGEN
   fi
 done
 
+# 1b. The starter ships its own MIT licence, and setup deletes it: each project
+#     picks its own licence, or none. An MIT LICENSE the project chose on purpose
+#     is tracked by git (added or committed), which silences this.
+if [ -f LICENSE ] && grep -q '^MIT License' LICENSE \
+   && ! git ls-files --error-unmatch LICENSE >/dev/null 2>&1; then
+  warn "LICENSE: untracked MIT licence, likely the starter's own; delete it, or git add it if this project chose MIT"
+fi
+
 # 2. Agent files: AGENTS.md stays short; CLAUDE.md is exactly one line.
 for f in AGENTS.md */AGENTS.md */*/AGENTS.md; do
   [ -f "$f" ] || continue
